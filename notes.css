@@ -1,0 +1,172 @@
+/* Global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #333;
+}
+
+header button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4caf50;
+    color: #fff;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: #45a049;
+}
+
+/* Note input */
+.note-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.note-input input,
+.note-input textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.note-input button {
+    padding: 10px;
+    border: none;
+    background-color: #2196f3;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.note-input button:hover {
+    background-color: #1976d2;
+}
+
+/* Search */
+.search-bar {
+    margin-top: 20px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Notes list */
+.notes-list {
+    margin-top: 30px;
+    display: grid;
+    gap: 15px;
+}
+
+.note {
+    background-color: #e3f2fd;
+    padding: 15px;
+    border-radius: 8px;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+.note:hover {
+    transform: scale(1.02);
+}
+
+.note h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.note p {
+    margin: 0;
+    color: #555;
+}
+
+.note-buttons {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.note-buttons button {
+    padding: 5px 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.edit-btn {
+    background-color: #ff9800;
+}
+
+.edit-btn:hover {
+    background-color: #fb8c00;
+}
+
+.delete-btn {
+    background-color: #f44336;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #ddd;
+}
+
+body.dark-mode .container {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .note {
+    background-color: #263238;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #333;
+    color: #ddd;
+    border: 1px solid #555;
+}
+
+body.dark-mode .search-bar input {
+    background-color: #333;
+    color: #ddd;
+    border: 1px solid #555;
+}
